@@ -85,7 +85,7 @@ export function Hero() {
             initial={{ opacity: 0, x: 30 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8, delay: 0.3, ease: 'easeOut' }}
-            className="w-full lg:w-72 xl:w-80 shrink-0 flex flex-col gap-4"
+            className="w-full lg:w-[460px] xl:w-[520px] shrink-0 flex flex-col gap-4"
           >
             {/* Profile photo */}
             <motion.div
@@ -98,8 +98,7 @@ export function Hero() {
                 <img
                   src={profileImg}
                   alt="Sanjith Yelavarthy"
-                  className="w-full object-cover object-top"
-                  style={{ maxHeight: '220px' }}
+                  className="w-full h-auto object-cover"
                 />
               </div>
             </motion.div>

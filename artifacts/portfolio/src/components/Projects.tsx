@@ -4,6 +4,7 @@ import { SectionHeader } from './SectionHeader';
 import { ExternalLink, Github, Code2 } from 'lucide-react';
 import mddsImg1 from '@assets/FBC314E2-6016-4311-BD57-12DEC0A5D685_1783273856970.jpeg';
 import mddsImg2 from '@assets/IMG_0678_1783273856971.jpeg';
+import newsDashImg from '@assets/1b65484d-b876-42cf-92fd-fca201d19df3_1783274856297.jpg';
 
 const projects = [
   {
@@ -13,7 +14,7 @@ const projects = [
     tech: ["React", "JavaScript", "REST APIs", "Data Visualization", "News Aggregation"],
     githubLink: "https://github.com/CODERTG2/NewsDash",
     articleLink: "https://www.congressionalappchallenge.us/25-il03/",
-    images: [],
+    images: [newsDashImg],
   },
   {
     title: "MDDS",
