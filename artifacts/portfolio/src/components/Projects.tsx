@@ -19,8 +19,8 @@ const projects = [
   {
     title: "NewsDash",
     date: "Jul 2025 – Present",
-    desc: "Congressional App Challenge winning app representing IL-03 District. Engineered a data pipeline and intuitive interface to aggregate, analyze, and present real-time news data.",
-    tech: ["React", "JavaScript", "REST APIs", "Data Visualization", "News Aggregation"],
+    desc: "Developed an advanced Retrieval-Augmented Generation (RAG) system for intelligent news analysis, combining semantic search, query decomposition, embedding-based retrieval, and iterative answer refinement to generate accurate, source-cited responses. Engineered a multi-layer retrieval pipeline with semantic caching, parallel processing, automated quality evaluation, and Model Context Protocol (MCP) integration, enabling conversational follow-up reasoning and seamless interoperability with AI assistants.",
+    tech: ["React", "JavaScript", "RAG", "AI/ML", "REST APIs", "Data Visualization", "News Aggregation"],
     githubLink: "https://github.com/CODERTG2/NewsDash",
     articleLink: "https://www.congressionalappchallenge.us/25-il03/",
     images: [],
@@ -28,7 +28,7 @@ const projects = [
   {
     title: "MDDS",
     date: "Jul 2025 – Oct 2025",
-    desc: "Developed during my time as an AI/ML Student Developer at Abbott. A medical device data system leveraging machine learning pipelines and retrieval-augmented generation to process and analyze device performance metrics — presented at the ODi Conference at Mayer Brown.",
+    desc: "Developed during my time as an AI/ML Student Developer at Abbott. An AI-powered medical research platform that combines FAISS vector search, biomedical language models, knowledge graphs, and real-time scientific literature retrieval to support complex diagnostic device research. Designed an intelligent multi-agent search architecture featuring adaptive search-mode selection, semantic caching, automated citation generation, and RAGAS-based answer evaluation to deliver reliable, research-grade responses from both indexed datasets and live academic sources.",
     tech: ["Python", "Machine Learning", "RAG", "AI/ML", "Healthcare Tech", "Data Analysis"],
     githubLink: "https://github.com/CODERTG2/MDDS",
     articleLink: null,

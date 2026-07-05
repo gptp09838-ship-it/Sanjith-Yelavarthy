@@ -1,0 +1,47 @@
+AI/ML Stack
+Language Model: Azure OpenAI GPT-4o-mini (medical-device-research-model)
+Embeddings: S-BioBert (pritamdeka/S-BioBert-snli-multinli-stsb)
+Vector Database: FAISS with L2 normalization
+NLP Processing: spaCy with English core model
+Entity Recognition: Custom medical entity extraction
+Data Infrastructure
+Knowledge Graph: NetworkX-based medical entity relationships
+Document Processing: PyPDF2 for scientific paper parsing
+Caching: MongoDB with MongoEngine ODM
+Real-time Search: ArXiv API integration
+Development Stack
+Backend: Python 3.8+ with asyncio support
+API Layer: Express.js with MCP protocol
+Protocol: Model Context Protocol (MCP) for tool communication
+Frontend: Modern HTML5 with responsive CSS
+Concurrency: ThreadPoolExecutor for parallel processing
+🔍 System Components
+Query Processing (UserQuery.py)
+Multi-query generation for comprehensive search coverage
+Temperature-controlled response generation (default: 0.5)
+Specialized prompting for medical device contexts
+Context Retrieval (ContextRetrieval.py)
+Dual-mode retrieval: vector similarity + knowledge graph
+Entity-based filtering and relevance scoring
+Configurable search depth (k=15 normal, k=30 deep)
+Deep Search (DeepSearch.py)
+Real-time ArXiv paper retrieval
+Keyword extraction and query optimization
+PDF processing and semantic chunking
+FAISS indexing for rapid similarity search
+Intelligent Ranking (Ranking.py)
+Context deduplication and relevance scoring
+Multi-source information integration
+Top-k selection for optimal response generation
+Quality Assessment (Evaluation.py)
+RAGAS-based evaluation metrics
+Answer drafting and improvement (threshold: 0.7)
+Faithfulness and relevance scoring
+Caching System (CacheDB.py, CacheHit.py)
+MongoDB-based semantic caching
+Query similarity matching for cache hits
+Separate caching for normal and deep search results
+Citation Generation (ScholarLink.py)
+Automatic Google Scholar link generation
+Source metadata extraction and formatting
+Academic citation support
