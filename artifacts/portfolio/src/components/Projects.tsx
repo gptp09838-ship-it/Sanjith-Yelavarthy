@@ -14,7 +14,7 @@ const projects = [
     tech: ["React", "JavaScript", "REST APIs", "Data Visualization", "News Aggregation"],
     githubLink: "https://github.com/CODERTG2/NewsDash",
     articleLink: "https://www.congressionalappchallenge.us/25-il03/",
-    images: [newsDashImg],
+    images: [],
   },
   {
     title: "MDDS",

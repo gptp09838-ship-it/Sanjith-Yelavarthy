@@ -40,8 +40,9 @@ export function Education() {
             <div className="absolute top-0 right-0 w-24 h-24 bg-primary/10 rounded-full blur-2xl"></div>
             <GraduationCap className="w-10 h-10 text-primary mb-6" />
             <h3 className="text-2xl font-bold text-white mb-2 leading-tight">Waubonsie Valley<br />High School</h3>
-            <div className="font-mono text-sm text-primary mb-8 uppercase tracking-widest">
-              Class of 2027 • Grade 11
+            <div className="flex flex-col gap-1 mb-8">
+              <span className="font-mono text-xs text-muted-foreground uppercase tracking-widest">Class of 2027</span>
+              <span className="font-mono text-lg text-primary uppercase tracking-widest font-bold">Grade 12 · Senior</span>
             </div>
 
             <div className="space-y-4">
