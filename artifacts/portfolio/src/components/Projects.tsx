@@ -1,11 +1,21 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { SectionHeader } from './SectionHeader';
-import { ExternalLink, Github, Code2 } from 'lucide-react';
+import { ExternalLink, Github, Code2, Rocket, Sparkles } from 'lucide-react';
 import mddsImg1 from '@assets/FBC314E2-6016-4311-BD57-12DEC0A5D685_1783273856970.jpeg';
 import mddsImg2 from '@assets/IMG_0678_1783273856971.jpeg';
 
 const projects = [
+  {
+    title: "RAG Enterprise Engine",
+    date: "2026 – In Progress",
+    desc: "After visiting Microsoft, Morningstar, CCC Intelligent Solutions, and other Chicago tech companies, I saw a clear gap: enterprise AI adoption is still blocked by hallucinations and insecure external data. This startup-in-progress is building specialized RAG engines that run on a company's own database, ensuring every answer comes from internal insights, reducing hallucinations, and letting employees safely accelerate their work.",
+    tech: ["RAG", "LLMs", "Vector Databases", "Enterprise AI", "B2B SaaS"],
+    githubLink: null,
+    articleLink: null,
+    images: [],
+    wip: true,
+  },
   {
     title: "NewsDash",
     date: "Jul 2025 – Present",
@@ -40,7 +50,9 @@ export function Projects() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: i * 0.1, duration: 0.5 }}
-              className="group relative bg-card border border-card-border rounded-sm hover:border-primary/40 transition-colors duration-500 overflow-hidden"
+              className={`group relative bg-card border rounded-sm hover:border-primary/40 transition-colors duration-500 overflow-hidden ${
+                project.wip ? 'border-primary/40 shadow-[0_0_24px_rgba(0,150,180,0.08)] dark:shadow-[0_0_24px_rgba(0,240,255,0.08)]' : 'border-card-border'
+              }`}
             >
               <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
 
@@ -48,8 +60,8 @@ export function Projects() {
                 <div className="flex flex-col md:flex-row gap-8 items-start md:items-center justify-between">
                   <div className="flex-1 space-y-4">
                     <div className="inline-flex items-center gap-2 px-3 py-1 rounded-sm border border-primary/25 bg-primary/8 text-primary font-mono text-xs uppercase tracking-widest">
-                      <Code2 size={14} />
-                      {i === 0 ? 'Featured Project' : 'Project'}
+                      {project.wip ? <Rocket size={14} /> : <Code2 size={14} />}
+                      {project.wip ? 'Startup In Progress' : i === 0 ? 'Featured Project' : 'Project'}
                     </div>
 
                     <h3 className="text-3xl font-bold text-foreground tracking-tight">{project.title}</h3>
@@ -69,14 +81,20 @@ export function Projects() {
                   </div>
 
                   <div className="w-full md:w-auto flex flex-row md:flex-col gap-3 md:min-w-[11rem]">
-                    <a
-                      href={project.githubLink}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="flex items-center justify-center gap-2 px-6 py-3 bg-primary text-primary-foreground font-mono text-sm font-bold uppercase tracking-wider rounded-sm hover:opacity-90 transition-all w-full"
-                    >
-                      <Github size={16} /> View Project
-                    </a>
+                    {project.githubLink ? (
+                      <a
+                        href={project.githubLink}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="flex items-center justify-center gap-2 px-6 py-3 bg-primary text-primary-foreground font-mono text-sm font-bold uppercase tracking-wider rounded-sm hover:opacity-90 transition-all w-full"
+                      >
+                        <Github size={16} /> View Project
+                      </a>
+                    ) : project.wip ? (
+                      <div className="flex items-center justify-center gap-2 px-6 py-3 bg-primary/10 border border-primary/30 text-primary font-mono text-sm font-bold uppercase tracking-wider rounded-sm w-full cursor-default">
+                        <Sparkles size={16} /> Coming Soon
+                      </div>
+                    ) : null}
                     {project.articleLink && (
                       <a
                         href={project.articleLink}
