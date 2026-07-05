@@ -7,7 +7,7 @@ import mddsImg2 from '@assets/IMG_0678_1783273856971.jpeg';
 
 const projects = [
   {
-    title: "RAG Enterprise Engine",
+    title: "Untitled Startup",
     date: "2026 – In Progress",
     desc: "After visiting Microsoft, Morningstar, CCC Intelligent Solutions, and other Chicago tech companies, I saw a clear gap: enterprise AI adoption is still blocked by hallucinations and insecure external data. This startup-in-progress is building specialized RAG engines that run on a company's own database, ensuring every answer comes from internal insights, reducing hallucinations, and letting employees safely accelerate their work.",
     tech: ["RAG", "LLMs", "Vector Databases", "Enterprise AI", "B2B SaaS"],
