@@ -1,0 +1,77 @@
+import React from 'react';
+import { motion } from 'framer-motion';
+import { SectionHeader } from './SectionHeader';
+import { Heart, Users, HeartHandshake, ShieldCheck } from 'lucide-react';
+
+const volRoles = [
+  {
+    role: "Board Member / Event Organizer",
+    org: "Shelltr Relief CO.",
+    date: "Apr 2025 – Present",
+    category: "Social Services",
+    icon: <Users size={24} className="text-primary" />
+  },
+  {
+    role: "Website Developer and Manager",
+    org: "Sews4Smiles",
+    date: "Jun 2026 – Present",
+    category: "Health",
+    icon: <Heart size={24} className="text-primary" />
+  },
+  {
+    role: "Leadership Volunteer – Camp Invention",
+    org: "National Inventors Hall of Fame",
+    date: "Jun 2025",
+    category: "Education",
+    icon: <ShieldCheck size={24} className="text-primary" />
+  },
+  {
+    role: "Digital Game and App Development Session Lead",
+    org: "APS Training Academy",
+    date: "Jun 2024 – Jul 2024",
+    category: "Education",
+    icon: <HeartHandshake size={24} className="text-primary" />
+  },
+  {
+    role: "Mathematics Tutor",
+    org: "OneInMath",
+    date: "Jan 2024 – May 2024",
+    category: "Education",
+    icon: <HeartHandshake size={24} className="text-primary" />
+  }
+];
+
+export function Volunteering() {
+  return (
+    <section id="volunteering" className="py-24 relative">
+      <div className="max-w-5xl mx-auto px-6">
+        <SectionHeader title="Volunteering" subtitle="Community Impact & Leadership" />
+        
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-12">
+          {volRoles.map((vol, i) => (
+            <motion.div 
+              key={i}
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: i * 0.1, duration: 0.5 }}
+              className="bg-card border border-card-border p-6 rounded-sm flex gap-6 items-start group hover:border-primary/40 transition-colors"
+            >
+              <div className="p-4 bg-background border border-border rounded-sm group-hover:border-primary/50 group-hover:bg-primary/5 transition-colors shrink-0">
+                {vol.icon}
+              </div>
+              <div>
+                <h3 className="font-bold text-white text-lg leading-tight mb-1">{vol.role}</h3>
+                <p className="font-mono text-sm text-primary mb-3">{vol.org}</p>
+                <div className="flex flex-wrap items-center gap-3 font-mono text-xs text-muted-foreground uppercase tracking-widest">
+                  <span className="px-2 py-1 bg-background border border-border rounded-sm">{vol.category}</span>
+                  <span>{vol.date}</span>
+                </div>
+              </div>
+            </motion.div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}

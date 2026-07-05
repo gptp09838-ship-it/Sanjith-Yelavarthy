@@ -1,6 +1,6 @@
-# [Project name]
+# Sanjith Yelavarthy — Portfolio
 
-_Replace the heading above with the project's name, and this line with one sentence describing what this app does for users._
+A personal portfolio website for Sanjith Yelavarthy, a CS/Engineering student at Waubonsie Valley High School, showcasing his experience, awards, education, skills, and projects.
 
 ## Run & Operate
 
