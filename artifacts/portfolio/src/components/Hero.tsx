@@ -30,7 +30,9 @@ export function Hero() {
       <div className="absolute inset-0 hero-glow z-0"></div>
       <div className="absolute inset-0 bg-gradient-to-b from-transparent via-background/20 to-background z-0"></div>
 
-      <div className="relative z-10 max-w-6xl mx-auto px-6 w-full pt-24 pb-20">
+      <div className="relative z-10 max-w-7xl mx-auto px-6 w-full pt-24 pb-20 flex flex-col gap-10">
+
+        {/* Row 1: intro (left) + photo (right) */}
         <div className="flex flex-col lg:flex-row items-start gap-12 lg:gap-16">
 
           {/* Left — main intro */}
@@ -80,20 +82,14 @@ export function Hero() {
             </div>
           </motion.div>
 
-          {/* Right — photo + skills panel */}
+          {/* Right — photo only */}
           <motion.div
             initial={{ opacity: 0, x: 30 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8, delay: 0.3, ease: 'easeOut' }}
-            className="w-full lg:w-[460px] xl:w-[520px] shrink-0 flex flex-col gap-4"
+            className="w-full lg:w-[420px] xl:w-[480px] shrink-0"
           >
-            {/* Profile photo */}
-            <motion.div
-              initial={{ opacity: 0, scale: 0.95 }}
-              animate={{ opacity: 1, scale: 1 }}
-              transition={{ duration: 0.7, delay: 0.4 }}
-              className="p-[1px] rounded-sm bg-gradient-to-b from-primary/40 via-border/20 to-transparent"
-            >
+            <div className="p-[1px] rounded-sm bg-gradient-to-b from-primary/40 via-border/20 to-transparent">
               <div className="rounded-sm overflow-hidden bg-background">
                 <img
                   src={profileImg}
@@ -101,45 +97,49 @@ export function Hero() {
                   className="w-full h-auto object-cover"
                 />
               </div>
-            </motion.div>
-
-            {/* Skills panel */}
-            <div className="p-[1px] rounded-sm bg-gradient-to-b from-primary/30 via-border/30 to-transparent">
-              <div className="bg-background/90 backdrop-blur-md rounded-sm p-6 border-l-2 border-primary/40">
-                <div className="font-mono text-xs text-primary uppercase tracking-widest mb-5 flex items-center gap-2">
-                  <span className="w-1.5 h-1.5 rounded-full bg-primary"></span>
-                  Skills & Tech
-                </div>
-
-                <div className="flex flex-col gap-5">
-                  {skillCategories.map((cat, idx) => (
-                    <motion.div
-                      key={cat.title}
-                      initial={{ opacity: 0, y: 10 }}
-                      animate={{ opacity: 1, y: 0 }}
-                      transition={{ delay: 0.5 + idx * 0.1, duration: 0.4 }}
-                    >
-                      <div className="text-xs font-mono text-muted-foreground uppercase tracking-wider mb-2">
-                        {cat.title}
-                      </div>
-                      <div className="flex flex-wrap gap-2">
-                        {cat.skills.map((skill) => (
-                          <span
-                            key={skill}
-                            className="px-2.5 py-1 text-xs bg-card border border-border text-gray-300 rounded-sm hover:border-primary/50 hover:text-white transition-colors"
-                          >
-                            {skill}
-                          </span>
-                        ))}
-                      </div>
-                    </motion.div>
-                  ))}
-                </div>
-              </div>
             </div>
           </motion.div>
-
         </div>
+
+        {/* Row 2: Skills — full width, 4 columns */}
+        <motion.div
+          initial={{ opacity: 0, y: 16 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.7, delay: 0.5 }}
+          className="p-[1px] rounded-sm bg-gradient-to-r from-primary/30 via-border/30 to-primary/10"
+        >
+          <div className="bg-background/90 backdrop-blur-md rounded-sm px-8 py-6 border-t-2 border-primary/30">
+            <div className="font-mono text-xs text-primary uppercase tracking-widest mb-5 flex items-center gap-2">
+              <span className="w-1.5 h-1.5 rounded-full bg-primary"></span>
+              Skills &amp; Tech
+            </div>
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
+              {skillCategories.map((cat, idx) => (
+                <motion.div
+                  key={cat.title}
+                  initial={{ opacity: 0, y: 8 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ delay: 0.6 + idx * 0.08, duration: 0.4 }}
+                >
+                  <div className="text-xs font-mono text-muted-foreground uppercase tracking-wider mb-3">
+                    {cat.title}
+                  </div>
+                  <div className="flex flex-wrap gap-2">
+                    {cat.skills.map((skill) => (
+                      <span
+                        key={skill}
+                        className="px-2.5 py-1 text-xs bg-card border border-border text-gray-300 rounded-sm hover:border-primary/50 hover:text-white transition-colors"
+                      >
+                        {skill}
+                      </span>
+                    ))}
+                  </div>
+                </motion.div>
+              ))}
+            </div>
+          </div>
+        </motion.div>
+
       </div>
 
       {/* Scroll cue */}
