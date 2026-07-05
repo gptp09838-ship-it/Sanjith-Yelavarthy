@@ -29,31 +29,54 @@
   --font-mono: var(--app-font-mono);
 }
 
-:root, .dark {
+/* ── Light mode (default) ── */
+:root {
+  --background: 210 30% 97%;
+  --foreground: 222 47% 8%;
+
+  --card: 210 25% 93%;
+  --card-foreground: 222 47% 8%;
+  --card-border: 220 20% 84%;
+
+  --primary: 183 70% 30%;
+  --primary-foreground: 0 0% 100%;
+
+  --muted: 210 20% 89%;
+  --muted-foreground: 215 20% 42%;
+
+  --accent: 183 70% 30%;
+  --accent-foreground: 0 0% 100%;
+
+  --border: 220 20% 84%;
+  --input: 220 20% 84%;
+  --ring: 183 70% 30%;
+
+  --app-font-sans: 'Outfit', sans-serif;
+  --app-font-mono: 'Space Mono', monospace;
+  --radius: 0.5rem;
+}
+
+/* ── Dark mode ── */
+.dark {
   --background: 222 47% 3%;
   --foreground: 210 40% 98%;
-  
+
   --card: 222 47% 5%;
   --card-foreground: 210 40% 98%;
   --card-border: 222 30% 12%;
-  
+
   --primary: 183 100% 50%;
   --primary-foreground: 222 47% 3%;
-  
+
   --muted: 222 30% 10%;
   --muted-foreground: 215 20% 65%;
-  
+
   --accent: 183 100% 50%;
   --accent-foreground: 222 47% 3%;
-  
+
   --border: 222 30% 12%;
   --input: 222 30% 12%;
   --ring: 183 100% 50%;
-  
-  --app-font-sans: 'Outfit', sans-serif;
-  --app-font-mono: 'Space Mono', monospace;
-  
-  --radius: 0.5rem;
 }
 
 @layer base {
@@ -68,25 +91,39 @@
   }
 }
 
+/* ── Grid background ── */
 .bg-grid {
   background-size: 50px 50px;
-  background-image: 
+  background-image:
+    linear-gradient(to right, rgba(0, 120, 130, 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 120, 130, 0.07) 1px, transparent 1px);
+}
+.dark .bg-grid {
+  background-image:
     linear-gradient(to right, rgba(0, 240, 255, 0.05) 1px, transparent 1px),
     linear-gradient(to bottom, rgba(0, 240, 255, 0.05) 1px, transparent 1px);
 }
 
+/* ── Hero glow ── */
 .hero-glow {
+  background: radial-gradient(circle at center, rgba(0, 150, 160, 0.08) 0%, transparent 50%);
+}
+.dark .hero-glow {
   background: radial-gradient(circle at center, rgba(0, 240, 255, 0.12) 0%, transparent 50%);
 }
 
+/* ── Card hover ── */
 .card-glow {
   transition: all 0.3s ease;
 }
-
 .card-glow:hover {
+  box-shadow: 0 0 25px rgba(0, 150, 160, 0.12);
+  border-color: rgba(0, 150, 160, 0.5);
+  transform: translateY(-2px);
+}
+.dark .card-glow:hover {
   box-shadow: 0 0 25px rgba(0, 240, 255, 0.1);
   border-color: rgba(0, 240, 255, 0.4);
-  transform: translateY(-2px);
 }
 
 .text-glow {
