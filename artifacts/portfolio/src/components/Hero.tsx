@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { ChevronDown, Code, Cpu, LineChart } from 'lucide-react';
+import { ChevronDown, Code, BrainCircuit, LineChart } from 'lucide-react';
 import profileImg from '@assets/IMG_0362_1783273829529.JPG';
 
 const skillCategories = [
@@ -57,7 +57,7 @@ export function Hero() {
             <div className="flex flex-wrap items-center gap-4 text-muted-foreground font-mono text-sm md:text-base">
               <div className="flex items-center gap-2"><Code size={16} className="text-primary" /> Computer Science</div>
               <span className="hidden md:inline text-border">·</span>
-              <div className="flex items-center gap-2"><Cpu size={16} className="text-primary" /> Engineering</div>
+              <div className="flex items-center gap-2"><BrainCircuit size={16} className="text-primary" /> Artificial Intelligence</div>
               <span className="hidden md:inline text-border">·</span>
               <div className="flex items-center gap-2"><LineChart size={16} className="text-primary" /> Data Science</div>
             </div>
