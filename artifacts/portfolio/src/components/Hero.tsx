@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { ChevronDown, Code, Cpu, LineChart } from 'lucide-react';
+import profileImg from '@assets/IMG_0362_1783273829529.JPG';
 
 const skillCategories = [
   {
@@ -79,13 +80,31 @@ export function Hero() {
             </div>
           </motion.div>
 
-          {/* Right — skills panel */}
+          {/* Right — photo + skills panel */}
           <motion.div
             initial={{ opacity: 0, x: 30 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8, delay: 0.3, ease: 'easeOut' }}
-            className="w-full lg:w-72 xl:w-80 shrink-0"
+            className="w-full lg:w-72 xl:w-80 shrink-0 flex flex-col gap-4"
           >
+            {/* Profile photo */}
+            <motion.div
+              initial={{ opacity: 0, scale: 0.95 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.7, delay: 0.4 }}
+              className="p-[1px] rounded-sm bg-gradient-to-b from-primary/40 via-border/20 to-transparent"
+            >
+              <div className="rounded-sm overflow-hidden bg-background">
+                <img
+                  src={profileImg}
+                  alt="Sanjith Yelavarthy"
+                  className="w-full object-cover object-top"
+                  style={{ maxHeight: '220px' }}
+                />
+              </div>
+            </motion.div>
+
+            {/* Skills panel */}
             <div className="p-[1px] rounded-sm bg-gradient-to-b from-primary/30 via-border/30 to-transparent">
               <div className="bg-background/90 backdrop-blur-md rounded-sm p-6 border-l-2 border-primary/40">
                 <div className="font-mono text-xs text-primary uppercase tracking-widest mb-5 flex items-center gap-2">

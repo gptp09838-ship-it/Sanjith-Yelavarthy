@@ -4,8 +4,8 @@ import { SectionHeader } from './SectionHeader';
 import { GraduationCap, BookOpen, Users } from 'lucide-react';
 
 const apCourses = [
-  "Biology", "Calculus BC", "Chemistry", "Computer Science A", "English Language", 
-  "English Literature", "Human Geography", "Macroeconomics", "Physics C: E&M", 
+  "Biology", "Calculus BC", "Chemistry", "Computer Science A", "English Language",
+  "English Literature", "Human Geography", "Macroeconomics", "Physics C: E&M",
   "Physics C: Mechanics", "Psychology", "Statistics", "US Government", "US History"
 ];
 
@@ -17,10 +17,10 @@ const activities = [
   { name: "Computer Science Club", role: "President" },
   { name: "SkillsUSA", role: "President" },
   { name: "VEX Robotics", role: "Vice President" },
-  { name: "American Rocketry Challenge", role: "Lead" },
-  { name: "Business Professionals of America", role: "Member" },
-  { name: "Science Olympiad", role: "Member" },
-  { name: "Math Team", role: "Member" },
+  { name: "American Rocketry Challenge", role: "Lead CAD" },
+  { name: "Business Professionals of America", role: "Competitor" },
+  { name: "Science Olympiad", role: "Competitor" },
+  { name: "Math Team", role: "Competitor" },
 ];
 
 export function Education() {
@@ -28,10 +28,10 @@ export function Education() {
     <section id="education" className="py-24 relative">
       <div className="max-w-5xl mx-auto px-6">
         <SectionHeader title="Education" subtitle="Academic Foundation" />
-        
+
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 mt-12">
           {/* Main School Info */}
-          <motion.div 
+          <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -39,11 +39,11 @@ export function Education() {
           >
             <div className="absolute top-0 right-0 w-24 h-24 bg-primary/10 rounded-full blur-2xl"></div>
             <GraduationCap className="w-10 h-10 text-primary mb-6" />
-            <h3 className="text-2xl font-bold text-white mb-2 leading-tight">Waubonsie Valley<br/>High School</h3>
+            <h3 className="text-2xl font-bold text-white mb-2 leading-tight">Waubonsie Valley<br />High School</h3>
             <div className="font-mono text-sm text-primary mb-8 uppercase tracking-widest">
               Class of 2027 • Grade 11
             </div>
-            
+
             <div className="space-y-4">
               <div>
                 <p className="text-xs font-mono text-muted-foreground uppercase tracking-widest mb-1">Unweighted GPA</p>
@@ -59,7 +59,7 @@ export function Education() {
 
           {/* Courses & Activities */}
           <div className="lg:col-span-2 space-y-8">
-            <motion.div 
+            <motion.div
               initial={{ opacity: 0, x: 20 }}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
@@ -69,7 +69,7 @@ export function Education() {
                 <BookOpen className="w-6 h-6 text-primary" />
                 <h4 className="text-xl font-bold text-white uppercase tracking-wider">Advanced Coursework</h4>
               </div>
-              
+
               <div className="mb-6">
                 <h5 className="text-sm font-mono text-muted-foreground uppercase tracking-widest mb-3">AP Courses</h5>
                 <div className="flex flex-wrap gap-2">
@@ -93,7 +93,7 @@ export function Education() {
               </div>
             </motion.div>
 
-            <motion.div 
+            <motion.div
               initial={{ opacity: 0, x: 20 }}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
